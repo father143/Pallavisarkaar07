@@ -37,7 +37,17 @@
         "required": true
       },
       "STRING_SESSION": {
-        "description": "A Pyrogram v2 String Session from @StringFatherRobot on Telegram.",
+        "description": "A Pyrogram v2 String Session from KING_STRING_SESSION_BOT on Telegram.",
+        "value": "",
+        "required": true
+      },
+      "SHRUTI_API_URL": {
+        "description": "Download API url. Leave it as it is.",
+        "value": "https://api.shrutibots.in",
+        "required": true
+      },
+      "SHRUTI_API_KEY": {
+        "description": "Get your API key from https://dash.shrutibots.in",
         "value": "",
         "required": true
       },
