@@ -66,7 +66,7 @@ def stream_markup_timer(_, chat_id, played, dur):
         ],
         [
             InlineKeyboardButton(text="❤️ owner ❤️", url="https://t.me/Galiyokabadshah",),
-            InlineKeyboardButton(text="🌎 sᴜᴘᴘᴏʀᴛ 🌎", url="https://t.me/pallavisarkaar",),
+            InlineKeyboardButton(text="🌎 sᴜᴘᴘᴏʀᴛ 🌎", url="https://t.me/pallavisarkar2",),
         ],
         [
             InlineKeyboardButton(text="▷", callback_data=f"ADMIN Resume|{chat_id}"),
